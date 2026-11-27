@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — The Hartono Household Budget</title>
+<meta name="description" content="HomeLedger: a household budget site for the Hartono family, November 2026. Income, spending, budgets, savings goals, bills and reports — all offline, all adding up.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f6f5e'/%3E%3Cpath d='M16 6 5 15h3v9h7v-6h2v6h7v-9h3L16 6z' fill='%23f4ead8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="30" height="30"><path d="M16 3 3 14h4v13h8v-8h2v8h8V14h4L16 3z" fill="#f4ead8"/><path d="M13 27v-8h6v8" fill="#2f6f5e"/></svg>
+      </span>
+      <span class="brand-text"><strong>HomeLedger</strong><small>The Hartono Household</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="#/" data-route="">Dashboard</a>
+      <a href="#/transactions" data-route="transactions">Transactions</a>
+      <a href="#/budget" data-route="budget">Budget</a>
+      <a href="#/goals" data-route="goals">Savings Goals</a>
+      <a href="#/bills" data-route="bills">Bills</a>
+      <a href="#/reports" data-route="reports">Reports</a>
+    </nav>
+    <p class="month-badge">November 2026</p>
+  </div>
+</header>
+<main class="wrap" id="view" aria-live="polite"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>HomeLedger</strong> — a household budget site for the Hartono family (Maya &amp; Daniel, with Sofia, 9, and Ben, 6). Figures cover November 2026, through the 27th, in US dollars.</p>
+    <p>Everything on this site is stored in its own files and in your browser (localStorage) — nothing is sent over the network. Added transactions, savings top-ups and paid bills are saved on this device only; use “Reset demo data” on the Transactions page to start over from the November figures.</p>
+  </div>
+</footer>
+<noscript><p class="wrap noscript">HomeLedger needs JavaScript to add up the budget — please enable it.</p></noscript>
+<script type="module" src="./main.js"></script>
+</body>
+</html>
